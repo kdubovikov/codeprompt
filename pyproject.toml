@@ -1,0 +1,20 @@
+[project]
+name = "codeprompt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kirill Dubovikov", email = "dubovikov.kirill@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+codeprompt = "codeprompt:main"
+
+[tool.uv.tools]
+codeprompt = { module = "codeprompt", attr = "main" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
